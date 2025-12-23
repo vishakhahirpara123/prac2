@@ -1,4 +1,4 @@
-const apiKey = "YOUR_API_KEY"; // put your API key here
+const apiKey = "YOUR_API_KEY"; 
 
 function getWeather() {
   const city = document.getElementById("cityInput").value;
@@ -37,3 +37,4 @@ function getWeather() {
       error.innerText = err.message;
     });
 }
+
