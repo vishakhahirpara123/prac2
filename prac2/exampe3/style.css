@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #1e1e1e;
+  color: white;
+  display: flex;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+.weather-box {
+  background: #2c2c2c;
+  padding: 20px;
+  width: 300px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+input {
+  width: 80%;
+  padding: 6px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 6px 15px;
+  cursor: pointer;
+}
+
+img {
+  width: 80px;
+}
+
+#error {
+  color: red;
+}
